@@ -27,11 +27,13 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
    * [Window Strike Bird (with no obvious injuries)](#window-strike-bird-with-no-obvious-injuries)
 * [Bobcats](#bobcats)
 * [Coyotes](#coyotes)
+   * [Coyotes With Mange](#coyotes-with-mange)
 * [Dead Animals](#dead-animals)
 * [Deer](#deer)
 * [Ducks](#ducks)
    * [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
    * [Legal Protections](#legal-protections)
+* [Herons and Egrets](#herons-and-egrets)
 * [Opossum](#opossum)
    * [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 * [Peafowl Deterrents](#peafowl-deterrents)
@@ -48,6 +50,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
    * [Shoe box/container examples:](#shoe-boxcontainer-examples)
    * [Makeshift heating pad example:](#makeshift-heating-pad-example)
    * [Reunited examples:](#reunited-examples)
+* [Still Mobile](#still-mobile)
 
 
 ***
@@ -280,6 +283,10 @@ If you observe that the Coyote's condition deteriorates such that it is unable t
 You may participate in community science by reporting all coyote sightings and encounters at https://ucanr.edu/sites/CoyoteCacher/
 You may also email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+### Coyotes With Mange
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Mange is endemic in our local [coyote/bobcat] population, and animals can sometimes recover without treatment. Per CA Dept of Fish and Wildlife, we can't trap or capture animals that are still mobile, and capture is very stressful for the animal. If it can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. Until then, please keep your distance, don't feed it or leave out food or water, and haze it if it approaches people. If you'd like to report your concerns to CDFW directly, you can reach their regional office at (858) 467-4201, though they're unlikely to step in.
+```
 # Dead Animals
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. You may dispose of the body yourself by using your trash disposal service in a garbage bag, by burying it, or by placing it in compost.
@@ -347,6 +354,10 @@ It is illegal to:
 If You See Injured or Distressed Ducks:
 - If a duck appears injured (limping, unable to fly, bleeding, or stuck), or if ducklings are orphaned or abandoned, please let us know.
 - Do not attempt to capture or care for injured ducks yourself unless instructed to do so - it’s easy to accidentally cause more harm.
+```
+# Herons and Egrets
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. We understand your concern, but it's normal for herons and egrets to visit residential neighborhoods. They're usually seen near water, but they also hunt on land for lizards, insects like dragonflies, and even small mammals. When hunting, they often stand still in one spot for long stretches so they don't scare off their prey, which can look concerning. We suggest watching the bird from a distance. If it hasn't moved on after a couple of hours, or it's condition declines, please reach back out to us.
 ```
 # Opossum 
 
@@ -439,7 +450,7 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 ```
 ### Shoe box/container examples:
 
-![Squirrel Container Examples](assets/images/squirrel nest.jpg)
+![Squirrel Container Examples](assets/images/squirrel-nest.jpg)
 
 ### Makeshift heating pad example:
 
@@ -451,3 +462,8 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 
 * [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 * [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
+
+# Still Mobile
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Per CA Dept of Fish and Wildlife, we're not permitted to trap or capture wildlife that is still reasonably mobile, even if the animal appears injured. Capture is very stressful and poses a risk to the animal and our staff, and many animals recover without intervention. If the animal can no longer walk, stand, or move away from people, please call our dispatch at (626) 792-7151 x970. In the meantime, please give it space and don't feed it. Let us know if you have any further questions.
+```
